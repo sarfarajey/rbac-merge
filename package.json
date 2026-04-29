@@ -1,0 +1,38 @@
+{
+  "name": "@sarfarajey/rbac-merge",
+  "version": "1.0.0",
+  "description": "Salesforce-style RBAC: profile baseline + additive permission-set overrides. Generic over role and feature names. Zero dependencies.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "rbac",
+    "permissions",
+    "roles",
+    "authorization",
+    "salesforce",
+    "permission-sets",
+    "access-control"
+  ],
+  "license": "MIT",
+  "author": "sarfarajey",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sarfarajey/rbac-merge.git"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
